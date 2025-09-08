@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unlocking the Code of Life: DNA Extraction</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lora', serif;
+            background-color: #f0f4f8;
+        }
+        .flowchart-step {
+            position: relative;
+            padding-bottom: 2.5rem;
+        }
+        .flowchart-step:not(:last-child)::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 100%;
+            bottom: -2.5rem;
+            width: 4px;
+            background-color: #118AB2;
+            transform: translateX(-50%);
+            margin-top: 1rem;
+        }
+        .flowchart-step .icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin: 0 auto 1rem;
+        }
+         .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+    <main class="max-w-6xl mx-auto p-4 sm:p-6 lg:p-8">
+
+        <header class="text-center my-8 md:my-12">
+            <h1 class="text-4xl md:text-6xl font-bold text-[#073B4C] leading-tight">Unlocking the Code of Life</h1>
+            <p class="text-lg md:text-xl text-[#118AB2] mt-2">Your Visual Guide to Extracting DNA from Fruit</p>
+        </header>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <div class="bg-white rounded-lg shadow-lg p-6 lg:col-span-3">
+                <h2 class="text-2xl font-bold text-[#073B4C] mb-4">What is DNA?</h2>
+                <p class="text-base">Deoxyribonucleic acid, or DNA, is the incredible "blueprint" found inside every living thing. It contains all the instructions needed for an organism to develop, survive, and reproduce. It's a super long molecule, coiled up tightly inside the nucleus of every single cell. Today, we're going to break open those cells and pull it out to see it with our own eyes!</p>
+            </div>
+        </div>
+        
+        <section class="mt-12">
+            <h2 class="text-3xl font-bold text-center text-[#073B4C] mb-8">Your Scientist's Toolkit</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-[#118AB2] mb-3">Glassware & Tools</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="text-2xl mr-3">🧪</span> 2 x Beakers (250 mL)</li>
+                        <li class="flex items-center"><span class="text-2xl mr-3">⚗️</span> 1 x Funnel</li>
+                        <li class="flex items-center"><span class="text-2xl mr-3">🌡️</span> 1 x Test Tube & Stirring Rod</li>
+                        <li class="flex items-center"><span class="text-2xl mr-3">🛍️</span> 1 x Zip-top Bag</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-[#06D6A0] mb-3">Key Ingredients</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="text-2xl mr-3">🍓</span> 1 x Soft Fruit (Strawberry/Banana)</li>
+                        <li class="flex items-center"><span class="text-2xl mr-3">🧂</span> ~1 tsp Table Salt (NaCl)</li>
+                        <li class="flex items-center"><span class="text-2xl mr-3">🧼</span> ~2 tsp Dish Soap</li>
+                        <li class="flex items-center"><span class="text-2xl mr-3">💧</span> ~100 mL Water</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-[#FF6B6B] mb-3">The Magic Ingredient</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center"><span class="text-2xl mr-3">❄️</span> ~50 mL Ice-Cold Isopropyl Alcohol (90%+)</li>
+                        <li class="flex items-center"><span class="text-2xl mr-3">👁️</span> 5 x Safety Goggles (Mandatory!)</li>
+                        <li class="flex items-center"><span class="text-2xl mr-3">☕</span> 1 x Coffee Filter</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="mt-12 bg-white rounded-lg shadow-lg p-6 md:p-8">
+            <h2 class="text-3xl font-bold text-center text-[#073B4C] mb-10">The Mission: A 4-Phase Extraction</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                <div class="flowchart-step">
+                    <div class="icon bg-[#FFD166] text-white"><span class="transform -rotate-12">💥</span></div>
+                    <h3 class="text-lg font-bold text-[#073B4C]">1. Mechanical Breakdown</h3>
+                    <p class="text-sm">Gently mash the fruit in a sealed bag. This physically breaks open the tough cell walls, the first barrier protecting the DNA.</p>
+                </div>
+                <div class="flowchart-step">
+                    <div class="icon bg-[#06D6A0] text-white">⚗️</div>
+                    <h3 class="text-lg font-bold text-[#073B4C]">2. Chemical Assist</h3>
+                    <p class="text-sm">Mix in the "Extraction Buffer" (soap and salt water). The soap dissolves the fatty cell and nuclear membranes, releasing the DNA.</p>
+                </div>
+                <div class="flowchart-step">
+                    <div class="icon bg-[#118AB2] text-white">💧</div>
+                    <h3 class="text-lg font-bold text-[#073B4C]">3. Filtration</h3>
+                    <p class="text-sm">Pour the mixture through a filter. This separates the DNA-rich liquid from the unwanted fruit pulp and seeds.</p>
+                </div>
+                <div class="flowchart-step">
+                    <div class="icon bg-[#FF6B6B] text-white">✨</div>
+                    <h3 class="text-lg font-bold text-[#073B4C]">4. The Big Reveal</h3>
+                    <p class="text-sm">Slowly pour ice-cold alcohol on top. DNA is not soluble in cold alcohol, causing it to clump together and become visible!</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="mt-12">
+             <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h2 class="text-2xl font-bold text-[#073B4C] mb-4">The Science of the "Extraction Buffer"</h2>
+                     <p class="mb-4 text-sm">This simple mixture is the key to dissolving the cell membranes. The soap breaks down fats (lipids), while the salt helps neutralize the DNA's charge, allowing it to clump together more easily. Water simply acts as the solvent for it all.</p>
+                    <div class="chart-container h-64 md:h-72">
+                        <canvas id="bufferChart"></canvas>
+                    </div>
+                </div>
+                 <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h2 class="text-2xl font-bold text-[#073B4C] mb-4">What Does Success Look Like?</h2>
+                    <p class="mb-4 text-sm">When the DNA precipitates, it won't look like the perfect double helix you see in textbooks. Instead, you'll see a substance with these characteristics. Here's what a typical successful extraction might look like when rated.</p>
+                    <div class="chart-container h-64 md:h-72">
+                        <canvas id="resultsChart"></canvas>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <section class="mt-12 bg-[#FF6B6B] text-white rounded-lg shadow-lg p-6">
+             <h2 class="text-3xl font-bold text-center mb-6">Safety Protocol: Mission Critical!</h2>
+             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div>
+                    <p class="text-4xl">👁️</p>
+                    <p class="font-semibold mt-2">Always Wear Goggles</p>
+                </div>
+                 <div>
+                    <p class="text-4xl">🧪</p>
+                    <p class="font-semibold mt-2">Handle Glassware with Care</p>
+                </div>
+                 <div>
+                    <p class="text-4xl">⛔</p>
+                    <p class="font-semibold mt-2">Do Not Eat Lab Materials</p>
+                </div>
+                <div>
+                    <p class="text-4xl">🔥</p>
+                    <p class="font-semibold mt-2">Keep Alcohol From Flames</p>
+                </div>
+             </div>
+        </section>
+
+    </main>
+    <script>
+        function wrapLabel(label) {
+            const maxLength = 16;
+            if (typeof label === 'string' && label.length > maxLength) {
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                words.forEach(word => {
+                    if ((currentLine + word).length > maxLength) {
+                        lines.push(currentLine.trim());
+                        currentLine = '';
+                    }
+                    currentLine += word + ' ';
+                });
+                lines.push(currentLine.trim());
+                return lines;
+            }
+            return label;
+        }
+
+        const sharedTooltipOptions = {
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            const item = tooltipItems[0];
+                            let label = item.chart.data.labels[item.dataIndex];
+                            if (Array.isArray(label)) {
+                                return label.join(' ');
+                            } else {
+                                return label;
+                            }
+                        }
+                    }
+                }
+            }
+        };
+
+        const bufferChartCtx = document.getElementById('bufferChart').getContext('2d');
+        const bufferChart = new Chart(bufferChartCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Water', 'Dish Soap', 'Salt'],
+                datasets: [{
+                    label: 'Buffer Composition',
+                    data: [90, 8, 2],
+                    backgroundColor: ['#118AB2', '#06D6A0', '#FFD166'],
+                    borderColor: '#ffffff',
+                    borderWidth: 4,
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                    },
+                    ...sharedTooltipOptions.plugins
+                },
+                cutout: '60%'
+            }
+        });
+
+        const resultsChartCtx = document.getElementById('resultsChart').getContext('2d');
+        const resultsChart = new Chart(resultsChartCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Cloudiness', 'Stringiness', 'Visible Amount'],
+                datasets: [{
+                    label: 'Observation Score (out of 10)',
+                    data: [9, 8, 6],
+                    backgroundColor: ['#FF6B6B', '#FFD166', '#118AB2'],
+                    borderRadius: 5,
+                    borderWidth: 0
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        max: 10,
+                        grid: {
+                            display: false
+                        }
+                    },
+                    y: {
+                        grid: {
+                            display: false
+                        }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        display: false
+                    },
+                    ...sharedTooltipOptions.plugins
+                }
+            }
+        });
+    </script>
+</body>
+</html>
